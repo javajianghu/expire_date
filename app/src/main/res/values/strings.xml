@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">到期了</string>
+    <string name="tagline">到期不慌，心里有数</string>
+
+    <!-- 首页 -->
+    <string name="home_title">到期清单</string>
+    <string name="home_empty_title">还没有到期提醒</string>
+    <string name="home_empty_subtitle">点击下方按钮添加一个吧</string>
+    <string name="home_fab_add">添加</string>
+
+    <!-- 状态 -->
+    <string name="status_expired">已过期</string>
+    <string name="status_remaining">剩余</string>
+    <string name="status_total">共</string>
+    <string name="status_normal">进行中</string>
+
+    <!-- 添加页 -->
+    <string name="add_title">添加到期提醒</string>
+    <string name="add_name_label">物品名称</string>
+    <string name="add_name_placeholder">比如：牛奶 / 健身卡 / 签证</string>
+    <string name="add_duration_label">过期时长</string>
+    <string name="add_expire_at_label">到期时间</string>
+    <string name="add_save">保存</string>
+    <string name="add_cancel">取消</string>
+    <string name="add_duration_hint">输入数字</string>
+
+    <!-- 单位 -->
+    <string name="unit_minute">分钟</string>
+    <string name="unit_hour">小时</string>
+    <string name="unit_day">天</string>
+    <string name="unit_month">月</string>
+    <string name="unit_year">年</string>
+
+    <!-- 详情页 -->
+    <string name="detail_title">详情</string>
+    <string name="detail_name">名称</string>
+    <string name="detail_expire_at">到期时间</string>
+    <string name="detail_total_duration">总时长</string>
+    <string name="detail_created_at">添加时间</string>
+    <string name="detail_retime">重新计时</string>
+    <string name="detail_retime_confirm">将从现在开始重新计时，确认吗？</string>
+    <string name="detail_history">历史记录</string>
+    <string name="detail_history_empty">还没有历史记录</string>
+
+    <!-- 历史页 -->
+    <string name="history_title">历史记录</string>
+    <string name="history_empty">还没有任何历史</string>
+    <string name="history_period">%1$s 至 %2$s</string>
+    <string name="history_count">共 %1$d 条</string>
+
+    <!-- 操作 -->
+    <string name="action_detail">详情</string>
+    <string name="action_retime">重新计时</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+
+    <!-- 删除确认 -->
+    <string name="delete_confirm">确定要删除「%1$s」吗？此操作会同时清理历史记录。</string>
+
+    <!-- 权限引导 -->
+    <string name="perm_title">需要开启以下权限</string>
+    <string name="perm_notif_title">通知权限</string>
+    <string name="perm_notif_desc">用于在物品到期时通知你</string>
+    <string name="perm_alarm_title">精确闹钟</string>
+    <string name="perm_alarm_desc">用于在准确的到期时间响铃提醒（Android 12+ 需手动授予）</string>
+    <string name="perm_boot_title">开机自启</string>
+    <string name="perm_boot_desc">重启后自动恢复提醒</string>
+    <string name="perm_open_settings">前往设置</string>
+    <string name="perm_continue">继续使用</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel_name">到期提醒</string>
+    <string name="notif_channel_desc">当物品即将到期或已过期时通知</string>
+    <string name="notif_title">%1$s 到期了</string>
+    <string name="notif_text">点击查看详情</string>
+</resources>

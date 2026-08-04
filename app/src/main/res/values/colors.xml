@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主品牌色：薄荷绿（新鲜、安心、不过期的感觉） -->
+    <color name="brand_primary">#FF3FB68C</color>
+    <color name="brand_primary_dark">#FF2A8F6E</color>
+    <color name="brand_primary_light">#FFB4E5D5</color>
+
+    <!-- 中性色 -->
+    <color name="neutral_50">#FFFAFAFA</color>
+    <color name="neutral_100">#FFF5F5F5</color>
+    <color name="neutral_200">#FFEEEEEE</color>
+    <color name="neutral_400">#FFBDBDBD</color>
+    <color name="neutral_600">#FF757575</color>
+    <color name="neutral_800">#FF424242</color>
+    <color name="neutral_900">#FF1F1F1F</color>
+
+    <!-- 语义色 -->
+    <color name="danger">#FFE53935</color>
+    <color name="danger_dark">#FFB71C1C</color>
+    <color name="warning">#FFFB8C00</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
